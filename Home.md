@@ -6,7 +6,7 @@ Welcome to the open-smart-desk wiki!
 - **Gamification for Health:** Make staying active enjoyable with gamification elements that turn position changes into a fun and engaging experience.
 - **Accessible Technology:** Powered by Raspberry Pi and equipped with advanced sensors, the  Smart Desk is both accessible and cutting-edge.
 
-## 💻 Smart Desk Modular System
+## 🧩 Smart Desk Modular System
 
 The Smart Desk is a modular system, comprising interchangeable components seamlessly connected through the Smart Desk Server, creating a cohesive ecosystem for an enhanced user experience. Each module operates independently and can be replaced or upgraded, offering flexibility and customization.
 
