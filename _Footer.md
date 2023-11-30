@@ -3,5 +3,5 @@ Join the global initiative to combat sedentary lifestyles. Contribute to the  Sm
 
 * 🌐 **[Smart Desk Website](https://desk.zentala.io/)**: Your go-to for hardware modules setup guides, software, and setup instructions.
 * 💡 **[Redit r/OpenSmartDesk](https://www.reddit.com/r/OpenSmartDesk/)** Share and discuss visionary ideas! Propose, discuss, and shape the future features.
-* 💼 **[GitHub Project](https://github.com/zentala/desk.zentala.io/projects)** Define, refine, discuss and pick up some tasks for your to enhance the project. 
+* 💼 **[GitHub Project](https://github.com/zentala/open-smart-desk/projects)** Define, refine, discuss and pick up some tasks for your to enhance the project. 
 * 🛠️ **[Discord Engineers Hub](https://discord.com/invite/7s7P9Kga)** Engage in real-time contributors discussions, supporting each other and colaborating together.
