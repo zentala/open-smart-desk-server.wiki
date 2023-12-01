@@ -1,6 +1,3 @@
-Welcome to the open-smart-desk wiki!
-
-
 ## 🚀 Features
 - **Innovative Height Adjustment:** Experience a desk that adapts to your needs, promoting a dynamic and health-conscious work environment.
 - **Gamification for Health:** Make staying active enjoyable with gamification elements that turn position changes into a fun and engaging experience.
@@ -10,19 +7,11 @@ Welcome to the open-smart-desk wiki!
 
 The Smart Desk is a modular system, comprising interchangeable components seamlessly connected through the Smart Desk Server, creating a cohesive ecosystem for an enhanced user experience. Each module operates independently and can be replaced or upgraded, offering flexibility and customization.
 
-### Physical Modules
-1. **Electronic Height Control Module:**
-   - Experiment with electronic height adjustments through the control panel.
-   - Explore integration with various desk models for a tailored experience.
-
-2. **Controller Customization Module:**
-   - Modify the physical controller, experimenting with different button configurations.
-
-3. **Health Analytics Module:**
-   - Dive into analytics features, tracking user positions, sitting postures, and promoting a healthier work routine.
-
-4. **Presence Detection Module:**
-   - Explore the integration of sensors for presence detection, filtering, and processing data for privacy-conscious position tracking.
+### Hardware Components
+We can define 3-4 types of hardware components:
+* Electronic Driving Control Control Module responsibe for moving motors and providing current height of the table
+* Variuous combinations and options o presence / pose recognision sensors
+* Optional phisical controller, in basic versin with buttons "TOP", "DOWN", "MEM1", "MEM2" and led digit screen for current height visibility overview
 
 ### Software Components
 1. **Smart Desk Server:**
@@ -43,6 +32,34 @@ The Smart Desk is a modular system, comprising interchangeable components seamle
    - A desktop application for seamless integration with the user's operating system.
    - Offers a more immersive experience with the Smart Desk, closer to the user's daily workflow.
 
+### How can you particiapte? 
+1. **Electronic Driving Control Control Module**
+   - Help me to separate motor driving and height measuring functions into separate module and let's design it to be cost-effective.
+   - Document your integration with your desk model for other users future needs.
+
+2. **Electronic Phisical Controller**
+   - play with it's design and feautures, eg. I am planning to:
+     - test buzzer inside for discrete reminging me about the need of break.
+     - looking for useful buttons board design to interact with this smart motivational algorithms. 
+
+3. **Presence Detection Module:**
+   - Explore and document possbilities of the integration of sensors for presence and pose detection, considering privacy concerns
+   - Develop filtering, and processing data into simple to understand user activity timeline.
+
+4. **Develop Admin panel**
+   - We need a way to easly connect with multiple components of types and unify types of data we operate for overall logic
+   - Way to define smart rules and scenarios
+
+4. **Health Analytics Module:**
+   - Dive into data analytics, analising user positions, sitting postures, habbits.
+
+5. **Develop semless UI for promoting a healthier work routine**
+   - Consider phisical interfaces (buttons, buzzers, screens, LED diodes or bars) and digital ones (web app, OS native app)
+   - 
+
+
+
+
 ### Future Development and Community Collaboration
 As we continue to redefine the way we work and prioritize health, contributors are invited to explore and experiment with various aspects:
 - **Desk Integrations:** Enhance compatibility with different desk models for diverse user experiences.
@@ -51,11 +68,3 @@ As we continue to redefine the way we work and prioritize health, contributors a
 - **Health Motivation Strategies:** Devise methods to motivate users to adopt healthier work habits, integrating with daily routines.
 - **Computer Integration:** Investigate seamless integration with computers, providing personalized suggestions for breaks and healthy habits.
 
-
-
-## 🤝 How to Contribute & Join the Community
-Join the global initiative to combat sedentary lifestyles. Contribute to the  Smart Desk project: customize the code, play with user interface and improve user experience, improve pose and health analytics, experiment with electronics, share your ideas, and collaborate with enthusiasts worldwide. Be part of the movement to redefine the way we work and prioritize our health. Ready to elevate your workspace? Join the  Smart Desk community today!
-
-* 💡 **[Redit r/OpenSmartDesk](https://www.reddit.com/r/OpenSmartDesk/)** Share and discuss visionary ideas! Be the first to propose, discuss, and shape the future features.
-* 💼 **[GitHub Project](https://github.com/zentala/desk.zentala.io/projects)** Contribute and track project progress.
-* 🛠️ **[Discord Engineers Hub](https://discord.com/invite/7s7P9Kga)** Engage in real-time developer discussions, share ideas, and stay updated on the latest features.
